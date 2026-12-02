@@ -1,0 +1,106 @@
+:root {
+  --bg: #0b0a09;
+  --panel: #151311;
+  --well: #080707;
+  --col2: #0d0c0b;
+  --line: #2a2622;
+  --track: #36312b;
+  --strip: #2a2622;
+  --ink: #f3e9d2;
+  --sub: #b8ad98;
+  --acc: #f0141e;
+  --acc2: #e6d8ba;
+  --knob: #1e1b18;
+  --edge: #3a352f;
+  --ptr: #f3e9d2;
+  --grid: #1a1715;
+  --on: #f3e9d2;
+  --onfg: #0b0a09;
+  --tipbg: #f3e9d2;
+  --tipfg: #0b0a09;
+  --hov: #26221e;
+  --logo: #f3e9d2;
+  --menubg: #151311;
+  --rs: 4px;
+  --rw: 5px;
+  --fui: "Instrument Sans", system-ui, sans-serif;
+  --fmono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg, #0b0a09);
+}
+
+* {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus,
+input:focus {
+  outline: none;
+}
+
+button {
+  font: inherit;
+}
+
+.kl {
+  font-family: var(--fui, system-ui, sans-serif);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 11px;
+  color: var(--sub, #b8ad98);
+  white-space: nowrap;
+}
+
+.hl {
+  font-family: var(--fui, system-ui, sans-serif);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  line-height: 12px;
+  color: var(--sub, #b8ad98);
+}
+
+/* Menu rows */
+.mi {
+  background: transparent;
+}
+
+.mi:hover {
+  background: var(--hov, #26221e);
+}
+
+/* Tooltips sit above cables, which are drawn later in the tree. */
+.tip {
+  position: absolute;
+  z-index: 8;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--tipbg, #f3e9d2);
+  color: var(--tipfg, #0b0a09);
+  font-family: var(--fmono, ui-monospace, monospace);
+  font-size: 10px;
+  line-height: 14px;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+/* Menus sit above the click-away backdrop. */
+.menu {
+  position: absolute;
+  z-index: 10;
+  box-sizing: border-box;
+  padding: 4px;
+  background: var(--menubg, #151311);
+  border: 1px solid var(--edge, #3a352f);
+  border-radius: var(--rs, 4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
